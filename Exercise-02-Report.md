@@ -1,3 +1,3 @@
-In this assignment, we hooked up a speaker and tested various sounds. One challenge was getting the audio to be loud enough, also some frequencies did not always create sound. Please check out our demonstration below, I did not make a song but just strung together some sounds that I thought were fun. 
+In this assignment, we hooked up a speaker and tested various sounds. One challenge was getting the audio to be loud enough, also some frequencies did not always create sound. Please check out our demonstration below, I did not make a song but just strung together some sounds that I thought were fun. I had quite a bit of fun trying to make my own music with this one.
 
 [Demonstration Video](https://drive.google.com/file/d/1IyDCDqv-350rE9X4MWykcCgwI5MULQij/view?usp=drive_link)
